@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.smartstay.jni.NativeBillingConnectorTest" tests="18" skipped="1" failures="0" errors="0" timestamp="2026-04-05T14:15:23" hostname="DESKTOP-DO90RJI" time="0.171">
+  <properties/>
+  <testcase name="CalculateSteps trả về mảng 6 phần tử hợp lệ" classname="com.smartstay.jni.NativeBillingConnectorTest" time="0.071"/>
+  <testcase name="calculateStepsSafe() ném IllegalStateException khi DLL chưa nạp" classname="com.smartstay.jni.NativeBillingConnectorTest" time="0.003">
+    <skipped/>
+  </testcase>
+  <testcase name="calculateStepsSafe() ném IllegalArgumentException khi giaCoban &lt;= 0" classname="com.smartstay.jni.NativeBillingConnectorTest" time="0.003"/>
+  <testcase name="calculateStepsSafe() ném IllegalArgumentException khi soNgay &lt;= 0" classname="com.smartstay.jni.NativeBillingConnectorTest" time="0.001"/>
+  <testcase name="R1: Check-in trước 6h → phụ thu 100% giá đêm" classname="com.smartstay.jni.NativeBillingConnectorTest" time="0.001"/>
+  <testcase name="soNgay=1 → R3=0%" classname="com.smartstay.jni.NativeBillingConnectorTest" time="0.025"/>
+  <testcase name="soNgay=2 → R3=0%" classname="com.smartstay.jni.NativeBillingConnectorTest" time="0.002"/>
+  <testcase name="soNgay=3 → R3=10%" classname="com.smartstay.jni.NativeBillingConnectorTest" time="0.002"/>
+  <testcase name="soNgay=7 → R3=10%" classname="com.smartstay.jni.NativeBillingConnectorTest" time="0.001"/>
+  <testcase name="soNgay=8 → R3=20%" classname="com.smartstay.jni.NativeBillingConnectorTest" time="0.001"/>
+  <testcase name="soNgay=30 → R3=20%" classname="com.smartstay.jni.NativeBillingConnectorTest" time="0.001"/>
+  <testcase name="isLibraryLoaded() trả về boolean hợp lệ (không throw)" classname="com.smartstay.jni.NativeBillingConnectorTest" time="0.002"/>
+  <testcase name="calculateStepsSafe() ném IllegalArgumentException khi gioCheckin &gt; 23" classname="com.smartstay.jni.NativeBillingConnectorTest" time="0.001"/>
+  <testcase name="R2: Gold member được miễn R1 và giảm 10% tổng" classname="com.smartstay.jni.NativeBillingConnectorTest" time="0.001"/>
+  <testcase name="Tổng hóa đơn [5] phải &gt; 0 với mọi tham số hợp lệ" classname="com.smartstay.jni.NativeBillingConnectorTest" time="0.001"/>
+  <testcase name="Giá cơ bản tổng = gia * soNgay (3 đêm, không có rule nào)" classname="com.smartstay.jni.NativeBillingConnectorTest" time="0.001"/>
+  <testcase name="R1: Check-in 6-10h → phụ thu 50% giá đêm" classname="com.smartstay.jni.NativeBillingConnectorTest" time="0.001"/>
+  <testcase name="Khi DLL không được nạp, getLoadErrorMessage() trả về thông báo lỗi" classname="com.smartstay.jni.NativeBillingConnectorTest" time="0.001"/>
+  <system-out><![CDATA[21:15:23.233 [Test worker] INFO com.smartstay.jni.NativeBillingConnector -- ✅ DLL 'smartstay_manager_native' nạp thành công.
+21:15:23.241 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Gọi CalculateSteps: giaCoban=350000, soNgay=3, gioCheckin=12, maHangThe=0, cuoiTuan=0, ngayLe=0
+21:15:23.241 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Kết quả: tong=945000, R4=0, R1=0, R3=105000, R2=0, giaCoban=1050000
+21:15:23.261 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Gọi CalculateSteps: giaCoban=500000, soNgay=2, gioCheckin=3, maHangThe=0, cuoiTuan=0, ngayLe=0
+21:15:23.261 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Kết quả: tong=1500000, R4=0, R1=500000, R3=0, R2=0, giaCoban=1000000
+21:15:23.312 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Gọi CalculateSteps: giaCoban=1000000, soNgay=1, gioCheckin=12, maHangThe=0, cuoiTuan=0, ngayLe=0
+21:15:23.313 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Kết quả: tong=1000000, R4=0, R1=0, R3=0, R2=0, giaCoban=1000000
+21:15:23.323 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Gọi CalculateSteps: giaCoban=1000000, soNgay=2, gioCheckin=12, maHangThe=0, cuoiTuan=0, ngayLe=0
+21:15:23.323 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Kết quả: tong=2000000, R4=0, R1=0, R3=0, R2=0, giaCoban=2000000
+21:15:23.326 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Gọi CalculateSteps: giaCoban=1000000, soNgay=3, gioCheckin=12, maHangThe=0, cuoiTuan=0, ngayLe=0
+21:15:23.326 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Kết quả: tong=2700000, R4=0, R1=0, R3=300000, R2=0, giaCoban=3000000
+21:15:23.329 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Gọi CalculateSteps: giaCoban=1000000, soNgay=7, gioCheckin=12, maHangThe=0, cuoiTuan=0, ngayLe=0
+21:15:23.329 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Kết quả: tong=6300000, R4=0, R1=0, R3=700000, R2=0, giaCoban=7000000
+21:15:23.332 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Gọi CalculateSteps: giaCoban=1000000, soNgay=8, gioCheckin=12, maHangThe=0, cuoiTuan=0, ngayLe=0
+21:15:23.332 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Kết quả: tong=6400000, R4=0, R1=0, R3=1600000, R2=0, giaCoban=8000000
+21:15:23.335 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Gọi CalculateSteps: giaCoban=1000000, soNgay=30, gioCheckin=12, maHangThe=0, cuoiTuan=0, ngayLe=0
+21:15:23.335 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Kết quả: tong=24000000, R4=0, R1=0, R3=6000000, R2=0, giaCoban=30000000
+21:15:23.343 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Gọi CalculateSteps: giaCoban=500000, soNgay=2, gioCheckin=3, maHangThe=2, cuoiTuan=0, ngayLe=0
+21:15:23.343 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Kết quả: tong=900000, R4=0, R1=0, R3=0, R2=100000, giaCoban=1000000
+21:15:23.345 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Gọi CalculateSteps: giaCoban=100000, soNgay=10, gioCheckin=12, maHangThe=2, cuoiTuan=1, ngayLe=1
+21:15:23.345 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Kết quả: tong=1165500, R4=495000, R1=0, R3=200000, R2=129500, giaCoban=1000000
+21:15:23.346 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Gọi CalculateSteps: giaCoban=350000, soNgay=3, gioCheckin=12, maHangThe=0, cuoiTuan=0, ngayLe=0
+21:15:23.346 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Kết quả: tong=945000, R4=0, R1=0, R3=105000, R2=0, giaCoban=1050000
+21:15:23.347 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Gọi CalculateSteps: giaCoban=500000, soNgay=2, gioCheckin=8, maHangThe=0, cuoiTuan=0, ngayLe=0
+21:15:23.347 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Kết quả: tong=1250000, R4=0, R1=250000, R3=0, R2=0, giaCoban=1000000
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

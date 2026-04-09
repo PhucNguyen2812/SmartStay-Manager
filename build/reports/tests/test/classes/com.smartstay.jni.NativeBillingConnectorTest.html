@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - NativeBillingConnectorTest</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<h1>NativeBillingConnectorTest</h1>
+<div class="breadcrumbs">
+<a href="../index.html">all</a> &gt; 
+<a href="../packages/com.smartstay.jni.html">com.smartstay.jni</a> &gt; NativeBillingConnectorTest</div>
+<div id="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox" id="tests">
+<div class="counter">18</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="failures">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="ignored">
+<div class="counter">1</div>
+<p>ignored</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="duration">
+<div class="counter">0.119s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox skipped" id="successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div id="tabs">
+<ul class="tabLinks">
+<li>
+<a href="#tab0">Tests</a>
+</li>
+<li>
+<a href="#tab1">Standard output</a>
+</li>
+</ul>
+<div id="tab0" class="tab">
+<h2>Tests</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Method name</th>
+<th>Duration</th>
+<th>Result</th>
+</tr>
+</thead>
+<tr>
+<td class="skipped">calculateStepsSafe() ném IllegalStateException khi DLL chưa nạp</td>
+<td class="skipped">calculateStepsSafe_whenDllNotLoaded_shouldThrowIllegalState()</td>
+<td class="skipped">-</td>
+<td class="skipped">ignored</td>
+</tr>
+<tr>
+<td class="success">calculateStepsSafe() ném IllegalArgumentException khi gioCheckin &gt; 23</td>
+<td class="success">calculateStepsSafe_withInvalidGioCheckin_shouldThrowIllegalArgument()</td>
+<td class="success">0.001s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">calculateStepsSafe() ném IllegalArgumentException khi giaCoban &lt;= 0</td>
+<td class="success">calculateStepsSafe_withZeroGia_shouldThrowIllegalArgument()</td>
+<td class="success">0.003s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">calculateStepsSafe() ném IllegalArgumentException khi soNgay &lt;= 0</td>
+<td class="success">calculateStepsSafe_withZeroNgay_shouldThrowIllegalArgument()</td>
+<td class="success">0.001s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">Tổng hóa đơn [5] phải &gt; 0 với mọi tham số hợp lệ</td>
+<td class="success">calculateSteps_alwaysPositiveFinalAmount()</td>
+<td class="success">0.001s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">Giá cơ bản tổng = gia * soNgay (3 đêm, không có rule nào)</td>
+<td class="success">calculateSteps_basicCase_shouldComputeCorrectBase()</td>
+<td class="success">0.001s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">R1: Check-in trước 6h → phụ thu 100% giá đêm</td>
+<td class="success">calculateSteps_earlyCheckin_shouldApplyR1_100Percent()</td>
+<td class="success">0.001s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">R2: Gold member được miễn R1 và giảm 10% tổng</td>
+<td class="success">calculateSteps_goldMember_shouldWaiveR1AndDiscount10Percent()</td>
+<td class="success">0.001s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">R1: Check-in 6-10h → phụ thu 50% giá đêm</td>
+<td class="success">calculateSteps_morningCheckin_shouldApplyR1_50Percent()</td>
+<td class="success">0.001s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">soNgay=1 → R3=0%</td>
+<td class="success">calculateSteps_r3TierBoundaries_shouldApplyCorrectDiscount(int, int)[1]</td>
+<td class="success">0.025s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">soNgay=2 → R3=0%</td>
+<td class="success">calculateSteps_r3TierBoundaries_shouldApplyCorrectDiscount(int, int)[2]</td>
+<td class="success">0.002s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">soNgay=3 → R3=10%</td>
+<td class="success">calculateSteps_r3TierBoundaries_shouldApplyCorrectDiscount(int, int)[3]</td>
+<td class="success">0.002s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">soNgay=7 → R3=10%</td>
+<td class="success">calculateSteps_r3TierBoundaries_shouldApplyCorrectDiscount(int, int)[4]</td>
+<td class="success">0.001s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">soNgay=8 → R3=20%</td>
+<td class="success">calculateSteps_r3TierBoundaries_shouldApplyCorrectDiscount(int, int)[5]</td>
+<td class="success">0.001s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">soNgay=30 → R3=20%</td>
+<td class="success">calculateSteps_r3TierBoundaries_shouldApplyCorrectDiscount(int, int)[6]</td>
+<td class="success">0.001s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">CalculateSteps trả về mảng 6 phần tử hợp lệ</td>
+<td class="success">calculateSteps_shouldReturnArrayOfSix()</td>
+<td class="success">0.071s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">Khi DLL không được nạp, getLoadErrorMessage() trả về thông báo lỗi</td>
+<td class="success">getLoadErrorMessage_whenDllMissing_shouldReturnMessage()</td>
+<td class="success">0.001s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">isLibraryLoaded() trả về boolean hợp lệ (không throw)</td>
+<td class="success">isLibraryLoaded_shouldNotThrow()</td>
+<td class="success">0.002s</td>
+<td class="success">passed</td>
+</tr>
+</table>
+</div>
+<div id="tab1" class="tab">
+<h2>Standard output</h2>
+<span class="code">
+<pre>21:15:23.233 [Test worker] INFO com.smartstay.jni.NativeBillingConnector -- ✅ DLL 'smartstay_manager_native' nạp thành công.
+21:15:23.241 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Gọi CalculateSteps: giaCoban=350000, soNgay=3, gioCheckin=12, maHangThe=0, cuoiTuan=0, ngayLe=0
+21:15:23.241 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Kết quả: tong=945000, R4=0, R1=0, R3=105000, R2=0, giaCoban=1050000
+21:15:23.261 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Gọi CalculateSteps: giaCoban=500000, soNgay=2, gioCheckin=3, maHangThe=0, cuoiTuan=0, ngayLe=0
+21:15:23.261 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Kết quả: tong=1500000, R4=0, R1=500000, R3=0, R2=0, giaCoban=1000000
+21:15:23.312 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Gọi CalculateSteps: giaCoban=1000000, soNgay=1, gioCheckin=12, maHangThe=0, cuoiTuan=0, ngayLe=0
+21:15:23.313 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Kết quả: tong=1000000, R4=0, R1=0, R3=0, R2=0, giaCoban=1000000
+21:15:23.323 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Gọi CalculateSteps: giaCoban=1000000, soNgay=2, gioCheckin=12, maHangThe=0, cuoiTuan=0, ngayLe=0
+21:15:23.323 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Kết quả: tong=2000000, R4=0, R1=0, R3=0, R2=0, giaCoban=2000000
+21:15:23.326 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Gọi CalculateSteps: giaCoban=1000000, soNgay=3, gioCheckin=12, maHangThe=0, cuoiTuan=0, ngayLe=0
+21:15:23.326 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Kết quả: tong=2700000, R4=0, R1=0, R3=300000, R2=0, giaCoban=3000000
+21:15:23.329 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Gọi CalculateSteps: giaCoban=1000000, soNgay=7, gioCheckin=12, maHangThe=0, cuoiTuan=0, ngayLe=0
+21:15:23.329 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Kết quả: tong=6300000, R4=0, R1=0, R3=700000, R2=0, giaCoban=7000000
+21:15:23.332 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Gọi CalculateSteps: giaCoban=1000000, soNgay=8, gioCheckin=12, maHangThe=0, cuoiTuan=0, ngayLe=0
+21:15:23.332 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Kết quả: tong=6400000, R4=0, R1=0, R3=1600000, R2=0, giaCoban=8000000
+21:15:23.335 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Gọi CalculateSteps: giaCoban=1000000, soNgay=30, gioCheckin=12, maHangThe=0, cuoiTuan=0, ngayLe=0
+21:15:23.335 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Kết quả: tong=24000000, R4=0, R1=0, R3=6000000, R2=0, giaCoban=30000000
+21:15:23.343 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Gọi CalculateSteps: giaCoban=500000, soNgay=2, gioCheckin=3, maHangThe=2, cuoiTuan=0, ngayLe=0
+21:15:23.343 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Kết quả: tong=900000, R4=0, R1=0, R3=0, R2=100000, giaCoban=1000000
+21:15:23.345 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Gọi CalculateSteps: giaCoban=100000, soNgay=10, gioCheckin=12, maHangThe=2, cuoiTuan=1, ngayLe=1
+21:15:23.345 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Kết quả: tong=1165500, R4=495000, R1=0, R3=200000, R2=129500, giaCoban=1000000
+21:15:23.346 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Gọi CalculateSteps: giaCoban=350000, soNgay=3, gioCheckin=12, maHangThe=0, cuoiTuan=0, ngayLe=0
+21:15:23.346 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Kết quả: tong=945000, R4=0, R1=0, R3=105000, R2=0, giaCoban=1050000
+21:15:23.347 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Gọi CalculateSteps: giaCoban=500000, soNgay=2, gioCheckin=8, maHangThe=0, cuoiTuan=0, ngayLe=0
+21:15:23.347 [Test worker] DEBUG com.smartstay.jni.NativeBillingConnector -- Kết quả: tong=1250000, R4=0, R1=250000, R3=0, R2=0, giaCoban=1000000
+</pre>
+</span>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="http://www.gradle.org">Gradle 8.8</a> at Apr 5, 2026, 9:15:24 PM</p>
+</div>
+</div>
+</body>
+</html>

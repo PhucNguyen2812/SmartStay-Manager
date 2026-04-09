@@ -1,0 +1,3 @@
+D:/cuoikitest/project/build/cmake/CMakeFiles/smartstay_manager_native.dir
+D:/cuoikitest/project/build/cmake/CMakeFiles/edit_cache.dir
+D:/cuoikitest/project/build/cmake/CMakeFiles/rebuild_cache.dir
